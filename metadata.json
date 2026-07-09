@@ -1,0 +1,6 @@
+{
+  "name": "CarBook",
+  "description": "A premium contactless car exploration and instant reservation showcase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
